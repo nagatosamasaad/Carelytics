@@ -1,0 +1,222 @@
+{
+  "generated_at": "2026-12-06T08:54:51",
+  "scope": "models fitted in Parts 4-5; scored fit-free on their stored held-out test windows",
+  "tasks": {
+    "return_30": {
+      "n_test": 18340,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "n_classes": 2,
+      "accuracy": 0.5226281352235551,
+      "balanced_accuracy": 0.5867333392883846,
+      "precision_macro": 0.5814789166792751,
+      "precision_micro": 0.5226281352235551,
+      "precision_weighted": 0.6580528373195448,
+      "recall_macro": 0.5867333392883846,
+      "recall_micro": 0.5226281352235551,
+      "recall_weighted": 0.5226281352235551,
+      "f1_macro": 0.5217564212474719,
+      "f1_micro": 0.5226281352235551,
+      "f1_weighted": 0.5292890097049153,
+      "imbalance_ratio": 2.1691722827026094,
+      "minority_share": 0.31553980370774265,
+      "majority_share": 0.6844601962922574,
+      "roc_auc_macro": 0.6179606589711601,
+      "roc_auc_weighted": 0.6179606589711601,
+      "roc_auc": 0.6179606589711601,
+      "roc_auc_note": ""
+    },
+    "return_90": {
+      "n_test": 18162,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "n_classes": 2,
+      "accuracy": 0.5405792313621848,
+      "balanced_accuracy": 0.5751205523586073,
+      "precision_macro": 0.5781196175321499,
+      "precision_micro": 0.5405792313621848,
+      "precision_weighted": 0.6061924244616957,
+      "recall_macro": 0.5751205523586073,
+      "recall_micro": 0.5405792313621848,
+      "recall_weighted": 0.5405792313621848,
+      "f1_macro": 0.5399717330906979,
+      "f1_micro": 0.5405792313621848,
+      "f1_weighted": 0.5363690842503955,
+      "imbalance_ratio": 1.5494104435710274,
+      "minority_share": 0.392247549829314,
+      "majority_share": 0.607752450170686,
+      "roc_auc_macro": 0.6074254904119188,
+      "roc_auc_weighted": 0.6074254904119188,
+      "roc_auc": 0.6074254904119188,
+      "roc_auc_note": ""
+    },
+    "return_180": {
+      "n_test": 17881,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "n_classes": 2,
+      "accuracy": 0.5820144287232257,
+      "balanced_accuracy": 0.579118323738632,
+      "precision_macro": 0.6072129038261291,
+      "precision_micro": 0.5820144287232257,
+      "precision_weighted": 0.6066541610139075,
+      "recall_macro": 0.579118323738632,
+      "recall_micro": 0.5820144287232257,
+      "recall_weighted": 0.5820144287232257,
+      "f1_macro": 0.5512896646328034,
+      "f1_micro": 0.5820144287232257,
+      "f1_weighted": 0.5526226689308062,
+      "imbalance_ratio": 1.0229663989139044,
+      "minority_share": 0.49432358369218726,
+      "majority_share": 0.5056764163078128,
+      "roc_auc_macro": 0.6290345623204395,
+      "roc_auc_weighted": 0.6290345623204396,
+      "roc_auc": 0.6290345623204395,
+      "roc_auc_note": ""
+    },
+    "diagnosis_group": {
+      "n_test": 29954,
+      "classes": [
+        "ACUTE_BRONCHITIS",
+        "CIRCULATORY_SYSTEM_DISORDERS",
+        "DIABETES_TYPE_1",
+        "DIABETES_UNSPECIFIED",
+        "GASTRITIS",
+        "GASTROENTERITIS",
+        "HYPERTENSION",
+        "MALARIA",
+        "MYALGIA",
+        "MYOCARDIAL_INFARCTION",
+        "OTHER",
+        "RHEUMATOID_ARTHRITIS",
+        "UPPER_RESPIRATORY_INFECTION"
+      ],
+      "n_classes": 13,
+      "accuracy": 0.5401949656139414,
+      "balanced_accuracy": 0.2603875786455271,
+      "precision_macro": 0.5113086187197802,
+      "precision_micro": 0.5401949656139414,
+      "precision_weighted": 0.632950846389074,
+      "recall_macro": 0.2603875786455271,
+      "recall_micro": 0.5401949656139414,
+      "recall_weighted": 0.5401949656139414,
+      "f1_macro": 0.26802425757867465,
+      "f1_micro": 0.5401949656139414,
+      "f1_weighted": 0.5113394157248077,
+      "imbalance_ratio": 964.8888888888889,
+      "minority_share": 0.0003004607064165053,
+      "majority_share": 0.28991119716899244,
+      "roc_auc_macro": 0.781563458553524,
+      "roc_auc_weighted": 0.8208280823560362,
+      "roc_auc": 0.781563458553524,
+      "roc_auc_note": ""
+    },
+    "high_cost": {
+      "n_test": 71341,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "n_classes": 2,
+      "accuracy": 0.9056503273012714,
+      "balanced_accuracy": 0.9040319333628374,
+      "precision_macro": 0.5313633351357396,
+      "precision_micro": 0.9056503273012714,
+      "precision_weighted": 0.9926523289845772,
+      "recall_macro": 0.9040319333628374,
+      "recall_micro": 0.9056503273012714,
+      "recall_weighted": 0.9056503273012714,
+      "f1_macro": 0.5343951630088454,
+      "f1_micro": 0.9056503273012714,
+      "f1_weighted": 0.9443062281042298,
+      "imbalance_ratio": 141.11354581673308,
+      "minority_share": 0.007036626904585021,
+      "majority_share": 0.9929633730954149,
+      "roc_auc_macro": 0.9602188515802261,
+      "roc_auc_weighted": 0.9602188515802261,
+      "roc_auc": 0.960218851580226,
+      "roc_auc_note": ""
+    },
+    "next_diagnosis": {
+      "n_test": 15466,
+      "classes": [
+        "CIRCULATORY_SYSTEM_DISORDERS",
+        "DIABETES_TYPE_1",
+        "DIABETES_UNSPECIFIED",
+        "HYPERTENSION",
+        "MALARIA",
+        "MYALGIA",
+        "MYOCARDIAL_INFARCTION",
+        "OTHER",
+        "RHEUMATOID_ARTHRITIS"
+      ],
+      "n_classes": 9,
+      "accuracy": 0.5583861373335057,
+      "balanced_accuracy": 0.19536723510742016,
+      "precision_macro": 0.29266001466235364,
+      "precision_micro": 0.5583861373335057,
+      "precision_weighted": 0.511182070149763,
+      "recall_macro": 0.19536723510742016,
+      "recall_micro": 0.5583861373335057,
+      "recall_weighted": 0.5583861373335057,
+      "f1_macro": 0.17158460720271196,
+      "f1_micro": 0.5583861373335057,
+      "f1_weighted": 0.4707724487115082,
+      "imbalance_ratio": 919.8333333333334,
+      "minority_share": 0.000387947756368809,
+      "majority_share": 0.3568472778999095,
+      "roc_auc_macro": 0.6878566765236531,
+      "roc_auc_weighted": 0.7548782626816387,
+      "roc_auc": 0.6878566765236531,
+      "roc_auc_note": ""
+    }
+  },
+  "extended_quality": [
+    {
+      "analysis": "Patient segmentation (KMeans)",
+      "quality metric": "silhouette (higher is better)",
+      "result": "0.48 \u00b7 2 segments \u00b7 76,236 patients"
+    },
+    {
+      "analysis": "Patient segmentation (KMeans)",
+      "quality metric": "stability on resampled halves (ARI)",
+      "result": "0.99"
+    },
+    {
+      "analysis": "Unusual claims (IsolationForest)",
+      "quality metric": "flagged claims \u00b7 agreement with amount z-rule",
+      "result": "2,323 (1.0%) \u00b7 88%"
+    },
+    {
+      "analysis": "Claim cost range (quantile GBM + conformal)",
+      "quality metric": "80% interval coverage (target 80%)",
+      "result": "79% (raw 79%) \u00b7 median width 1.7\u00d7"
+    },
+    {
+      "analysis": "Time to return (Kaplan\u2013Meier)",
+      "quality metric": "returned within 30 days / 365 days",
+      "result": "21% / 38% \u00b7 n = 61,029"
+    },
+    {
+      "analysis": "Time to return (Kaplan\u2013Meier)",
+      "quality metric": "log-rank p (gender) \u00b7 Cox concordance",
+      "result": "p = 0.000 \u00b7 C = 0.58"
+    },
+    {
+      "analysis": "Forecast \u2014 monthly claims",
+      "quality metric": "12-month hold-out MAPE vs seasonal naive",
+      "result": "9.2% vs 13.2% (gradient boosting (lags))"
+    },
+    {
+      "analysis": "Forecast \u2014 monthly cost",
+      "quality metric": "12-month hold-out MAPE vs seasonal naive",
+      "result": "10.4% vs 14.7% (gradient boosting (lags))"
+    }
+  ]
+}

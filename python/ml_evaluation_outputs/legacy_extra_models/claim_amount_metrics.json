@@ -1,0 +1,70 @@
+{
+  "task": "claim_amount",
+  "kind": "regression",
+  "champion": "Histogram gradient boosting",
+  "champion_metrics": {
+    "n_test": 53899,
+    "MAE": 10.945513098728677,
+    "MSE": 2481.801325315017,
+    "RMSE": 49.81768085042716,
+    "R2": -2.908547983277374,
+    "median_abs_pct_error": 33.33842676337401,
+    "within_25pct": 29.64433477430008,
+    "R2_log": -0.7063331693901118,
+    "model": "Histogram gradient boosting",
+    "champion_selected_on": "validation R2 in money units (-0.0634)"
+  },
+  "details": {
+    "n_train": 250750,
+    "n_valid": 54530,
+    "n_test": 53899,
+    "target_transform": "log1p; metrics reported on the original money scale",
+    "description": "Regression: total claim amount from information known at claim time.",
+    "notes": "Money-scale R2 is dominated by rare high-cost claims and by a 2022 claims spike in the training/validation window; MAE is the more stable summary.",
+    "elapsed_seconds": 8.5
+  },
+  "candidates": [
+    {
+      "task": "claim_amount",
+      "model": "Baseline (median claim)",
+      "n_test": 53899,
+      "MAE": 13.738625020872373,
+      "MSE": 821.6385526020889,
+      "RMSE": 28.664238217718065,
+      "R2": -0.2939850079853623,
+      "R2_log": -2.6033072599234663,
+      "median_abs_pct_error": 37.03703703703704,
+      "within_25pct": 1.896139074936455,
+      "validation_R2": -0.22295643710285007,
+      "is_champion": false
+    },
+    {
+      "task": "claim_amount",
+      "model": "Ridge regression",
+      "n_test": 53899,
+      "MAE": 9.6648037668963,
+      "MSE": 494.9025190592515,
+      "RMSE": 22.24640463219285,
+      "R2": 0.22058618348815617,
+      "R2_log": -0.6993026154795889,
+      "median_abs_pct_error": 31.89594688509117,
+      "within_25pct": 38.69645076903097,
+      "validation_R2": -0.21487573593195464,
+      "is_champion": false
+    },
+    {
+      "task": "claim_amount",
+      "model": "Histogram gradient boosting",
+      "n_test": 53899,
+      "MAE": 10.945513098728677,
+      "MSE": 2481.801325315017,
+      "RMSE": 49.81768085042716,
+      "R2": -2.908547983277374,
+      "R2_log": -0.7063331693901118,
+      "median_abs_pct_error": 33.33842676337401,
+      "within_25pct": 29.64433477430008,
+      "validation_R2": -0.06338550841839474,
+      "is_champion": true
+    }
+  ]
+}
