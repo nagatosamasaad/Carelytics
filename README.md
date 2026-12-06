@@ -1,19 +1,53 @@
-# Hospital-Readmission-Prediction
-*Project Overview:*
+Carelytics — Healthcare Analytics & Predictive Intelligence
 
-This project aims to analyze hospital patient data to identify the key factors associated with hospital readmissions and develop a Machine Learning model to predict the likelihood of a patient being readmitted within 30 days of discharge.
+<p align="center">
+  <img src="assets/carelytics_infographic.png" alt="Carelytics infographic: raw claims problem, cleaning pipeline, tools, KPIs and key results" width="100%" />
+</p>
 
-*Project Objectives:*
+<p align="center"><em>From raw claims to explainable evidence — DEPI Professional Data Analytics, Academic Project Defense.</em></p>
 
-* Analyze patient admission and discharge patterns.
-* Identify factors associated with hospital readmissions.
-* Analyze patients' length of stay and previous hospital visits.
-* Develop a predictive model to identify patients at higher risk of readmission.
-* Build an interactive Power BI dashboard to visualize key healthcare KPIs and support data-driven decision-making.
+---
 
-*Tools & Technologies:*
-Python, Pandas, SQL, Machine Learning, and Power BI.
+## 📎 Project Name
 
-*Expected Outcome:*
+**Carelytics** — Healthcare Analytics & Predictive Intelligence
 
-An integrated analytical solution that helps healthcare providers understand readmission patterns, identify high-risk cases, and support efforts to improve patient care and reduce avoidable hospital readmissions.
+An end-to-end medical-claims analytics project covering data cleaning, statistical testing, predictive modelling, SQL warehousing and BI reporting.
+
+---
+
+## 📌 Project Overview
+
+Carelytics turns a noisy, anonymised medical-claims extract (January 2015 – August 2025) into an auditable analytics asset. The source data mixes missing fields, duplicate rows, embedded headers and one-visit anonymous patients, so the project treats cleaning as a first-class deliverable: every repair is flagged, counted and traced back to the source.
+
+The pipeline moves from raw CSV to a documented 48-column cleaned dataset, then to descriptive analytics, hypothesis tests, leakage-aware predictive models, a MySQL star schema, three reusable SQL queries, a Tableau dashboard and a Power BI semantic model.
+
+**At a glance**
+
+| Metric | Result |
+| --- | --- |
+| Source records | 538,544 rows × 39 columns |
+| Cleaned dataset | 359,179 rows × 48 columns, **0 missing cells** |
+| Duplicates removed | 179,276 exact duplicate rows |
+| Patients represented | 232,780 (76,236 identified, linked across visits) |
+| Observed patient-days | 175,015 |
+| Headline finding | Gini **0.62**; top 5% of patients hold **40.9%** of claim value |
+| Observed 30-day return | **22.46%** (not a readmission rate) |
+
+> Program context: Digital Egypt Pioneers Initiative (DEPI) — Professional Data Analytics track, delivered with YAT Learning Centers and Rowad Misr Digital.
+
+---
+
+## 👥 Team Members
+
+- Nagat Osama
+- Hadeer Ashraf
+- Magy Remon
+- Ebrahim Attef
+- Thomas Michel
+
+---
+
+## 🎓 Instructor
+
+**Prof. Amal Mahmoud** — Project Supervisor, DEPI Professional Data Analytics track.
